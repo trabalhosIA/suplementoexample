@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Ao publicar, troque pelo endereço final:
+# Sitemap: https://SEU-ENDERECO-AQUI/sitemap.xml
